@@ -26,7 +26,7 @@ const chapters = [
     description:
       "On December 11, a beautiful little boy named Vijay came into this world. The third child of the family, surrounded by endless love and care. And just like that, a wonderful story began.",
     note: "The little one who brought so much happiness.",
-    image: "/images/baby.png",
+    image: "/images/child-arrived.png",
   },
   {
     number: "02",
@@ -35,7 +35,7 @@ const chapters = [
     description:
       "His childhood wasn't always easy. Vijay faced health struggles and seizures during his early years. But with his family's love, care and support, he gradually recovered and grew into the cheerful little boy everyone adored.",
     note: "A strong little heart, loved beyond words.",
-    image: "/images/childhood.png",
+    image: "/images/fighter.png",
   },
   {
     number: "03",
@@ -62,7 +62,7 @@ const chapters = [
     description:
       "Just when life was filled with college memories and happy moments, an unexpected road accident became a difficult chapter in Vijay's journey. It was a challenging time for him and the people who cared about him. But with courage, support and time, he moved forward. Some moments change our lives, but they never define our entire story.",
     note: "A difficult chapter, but never the end of his story.",
-    image: "/images/falls-trip.png",
+    image: "/images/falls.png",
   },
   {
     number: "06",
@@ -71,7 +71,7 @@ const chapters = [
     description:
       "Among all the people college brought into his life, Manoj became someone truly special. Their friendship grew through endless conversations, silly jokes, shared experiences and countless memories. Even through difficult times, including the unexpected accident during their waterfall trip, their bond remained strong. Some people enter our lives as friends and slowly become family. Manoj is one of those people.",
     note: "Not just friends, but brothers by heart. ❤️",
-    image: "/images/manoj.png",
+    image: "/images/prands.png",
   },
   {
     number: "07",
@@ -80,7 +80,7 @@ const chapters = [
     description:
       "No matter how big the world gets, his heart always finds its way home. His mother and his sister's little girl, Sreelaya, mean the world to him. Playing with that little princess, making her laugh and spending time together are among his happiest moments.",
     note: "His biggest happiness lives at home.",
-    image: "/images/family.png",
+    image: "/images/world.png",
   },
   {
     number: "08",
@@ -89,7 +89,7 @@ const chapters = [
     description:
       "With dreams in his heart, Vijay came to Chennai searching for a job. Things weren't easy at first, and he took up part-time work while looking for the right opportunity. But he is talented, capable and full of potential. His journey is still unfolding, and beautiful opportunities are waiting for him.",
     note: "This is only the beginning of something wonderful.",
-    image: "/images/chennai.png",
+    image: "/images/dream.png",
   },
 ];
 
@@ -97,12 +97,12 @@ const memories = [
   {
     title: "Little Vijay",
     caption: "The beginning of a beautiful story.",
-    image: "/images/baby.png",
+    image: "/images/child.png",
   },
   {
     title: "Childhood Days",
     caption: "Those little moments that made him who he is.",
-    image: "/images/childhood.png",
+    image: "/images/fighter.png",
   },
   {
     title: "School Memories",
@@ -117,12 +117,12 @@ const memories = [
   {
     title: "A Special Friendship",
     caption: "Some friendships become family.",
-    image: "/images/manoj.png",
+    image: "/images/prands.png",
   },
   {
     title: "His Little World",
     caption: "The people who make every day brighter.",
-    image: "/images/family.png",
+    image: "/images/world.png",
   },
 ];
 
@@ -251,7 +251,7 @@ export default function Home() {
 
           <div className="hero-art">
             <StoryImage
-              src="/images/boy-baby - Copy.png"
+              src="/images/child.png"
               alt="Vijay as a little boy"
             />
           </div>
@@ -308,9 +308,8 @@ export default function Home() {
                 <span className="letter-date">A NOTE JUST FOR YOU</span>
                 <h3>Dear Vijay,</h3>
                 <p>
-                  Before you explore all these memories, here's one thing
-                  I want you to know. You are appreciated more than you
-                  realise. This little website is a collection of moments,
+                  Nee intha stry ah pakkurathukuuu munnadi unkittaa onu sollanum bruhhh, ithulaa unodaaa beautiful aana moments, unodaa lovable aana people lam irukkangaa, unoda life oda ups and downs ellamee irukkuuu.
+                  This little website is a collection of moments,
                   memories and wishes made especially for you.
                 </p>
                 <p>
@@ -579,7 +578,7 @@ export default function Home() {
       {/* DREAMS */}
       <section className="dream-section">
         <StoryImage
-          src="/images/work-hunt.png"
+          src="/images/hunt.png"
           alt="Vijay looking towards his dreams"
         />
 
@@ -672,7 +671,7 @@ export default function Home() {
         >
           <div className="birthday-art">
             <StoryImage
-              src="/images/birthday.png"
+              src="/images/bday.png"
               alt="Vijay celebrating his 22nd birthday"
             />
           </div>
@@ -708,7 +707,7 @@ export default function Home() {
               wonderful person you are.
               <br />
               Enala mudinchathaa panirukken ivlothaa mudinjithuuu,
-              have a happiest birthdayyy.
+              have a happiest birthdayyy eliii kuttyyy.
               Inum neraiyaa neraiyaaa alaganaa happy aana chapters
               ellame intha stry la add aagum happyy iru nee epayumeee!
             </p>
